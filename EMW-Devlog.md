@@ -15,6 +15,8 @@
     bin/rake
     ```
 
+- Next, now that our haml setup is pretty much done: I'll be finishing up sponsors presentation
+
 ## 14 June 2016
 
 - Set up the github org. Both of you are invited as collaborators, and the source code for the main website is at matchboxcowork/matchboxstudio.org. I'm waiting on Amanda (just emailed her tonight) to help us obtain a nonprofit GitHub account so that we can have private repositories if needed.
