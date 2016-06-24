@@ -1,3 +1,20 @@
+## 23 June 2016
+
+- Helped @patnir set up a dev instance of matchboxstudio.org on his Windows computer. For the curious, we used [WPN-XM](http://wpn-xm.org/index.html), along with [RubyInstaller](http://rubyinstaller.org).
+
+- Continuing to work on splitting up index.html into haml partials. I set up the requisite Ruby dependencies so that all devs can run the Haml compiler, and wrote a command to build all haml files. See my [`5_hamlify`](https://github.com/matchboxcowork/matchboxstudio.org/tree/5_hamlify) branch for current work. Basically, generating all the html for the site will look like this:
+
+    ```sh
+    # First time you clone the repository, run:
+    bundle install # `gem install bundler` if you don't have it installed yet
+
+    # To watch for haml changes and constantly recompile:
+    bin/guard
+
+    # To compile all haml once and exit:
+    bin/rake
+    ```
+
 ## 14 June 2016
 
 - Set up the github org. Both of you are invited as collaborators, and the source code for the main website is at matchboxcowork/matchboxstudio.org. I'm waiting on Amanda (just emailed her tonight) to help us obtain a nonprofit GitHub account so that we can have private repositories if needed.
