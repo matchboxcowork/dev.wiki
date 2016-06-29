@@ -1,3 +1,12 @@
+## 28 June 2016
+
+- Updated matchboxstudio.org [README][0] with dev environment setup guide
+- Merged my branch converting page templates to Haml, closed issue #5
+- Still waiting on documentation to obtain nonprofit account from Amanda
+- Waiting to hear back from @patnir --- I may continue helping him get a dev environment set up, or I may try to set up a general-purpose dev environment on AWS 
+
+[0]: https://github.com/matchboxcowork/matchboxstudio.org/blob/master/README.md
+
 ## 23 June 2016
 
 - Helped @patnir set up a dev instance of matchboxstudio.org on his Windows computer. For the curious, we used [WPN-XM](http://wpn-xm.org/index.html), along with [RubyInstaller](http://rubyinstaller.org).
