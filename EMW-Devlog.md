@@ -1,3 +1,9 @@
+## 19 July 2016
+
+- Added urls to sponsors
+- Pushed the [sponsors redesign](https://github.com/matchboxcowork/matchboxstudio.org/pull/8) code to production.
+- In doing so, I set up the ruby environment and build configuration on prod
+
 ## 28 June 2016
 
 - Updated matchboxstudio.org [README][0] with dev environment setup guide
