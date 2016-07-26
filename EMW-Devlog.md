@@ -1,6 +1,6 @@
 ## 26 July 2016
 
-All my work today was commits on matchboxstudio.org, so:
+All my work today was committed to matchboxstudio.org, so:
 - [`83151af`] removed mercurial repository that (afaik) nobody is using
 - [`0bf1e27`] Restore slide panel quotes (closes #6)
 - [`46102ac`] Remove old, unused files from root of the repo (closes #7)
