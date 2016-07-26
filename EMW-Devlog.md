@@ -1,3 +1,12 @@
+## 26 July 2016
+
+All my work today was commits on matchboxstudio.org, so:
+- [`83151af`] removed mercurial repository that (afaik) nobody is using
+- [`0bf1e27`] Restore slide panel quotes (closes #6)
+- [`46102ac`] Remove old, unused files from root of the repo (closes #7)
+- [`1c991cd`] removed old, unused files from root
+- [`11492f4`] Updated pricing to match new scheme, fixed missing fonts (closes #9)
+
 ## 19 July 2016
 
 - Added urls to sponsors
